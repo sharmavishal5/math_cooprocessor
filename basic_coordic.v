@@ -11,6 +11,7 @@ module basic_coordic(
     reg signed [17:0] atan_table [0:15];
 
     initial begin
+        // radian * 2^14
         atan_table[0]  = 18'd12867;
         atan_table[1]  = 18'd7596;
         atan_table[2]  = 18'd4013;
